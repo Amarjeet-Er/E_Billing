@@ -1,0 +1,125 @@
+
+/* =====================================================
+   Jay Maa Hardware & Mill Store - SYSTEM THEME (FINAL)
+   Developer: Amarjeet Kumar
+===================================================== */
+
+/* --ion-primary LIGHT MODE – DEFAULT */
+:root {
+  /* PRIMARY BRAND COLORS */
+  --ion-primary: #0054e9;
+  --ion-primary-shade: #0d47a1;
+  --ion-primary-tint: #1e88e53b;
+
+  --ion-secondary: #6c63ff;
+  --ion-tertiary: #00acc1;
+
+  /* --ion-primary TEXT COLORS */
+  --ion-text-dark: #263238;
+  --ion-text-medium: #455a64;
+  --ion-text-light: #78909c;
+  --ion-text-white: #ffffff;
+
+  /* --ion-primary SURFACE / CARD BACKGROUNDS */
+  --ion-surface: #ffffff;
+  --ion-surface-light: #f5f7fa;
+  --ion-surface-dark: #eceff1;
+  --ion-item-background: #ffffff;
+
+  /* --ion-primary BORDERS */
+  --ion-border: #e0e0e0;
+  --ion-border-soft: #e8e8e8;
+  --ion-divider: #ccd1d9;
+
+  /* --ion-primary BACKGROUND */
+  --ion-background: #f0f2f5;
+  --ion-background-alt: #e9eef3;
+
+  /* --ion-primary BRAND */
+  --ion-brand-1: #3949ab;
+  --ion-brand-2: #0097a7;
+
+  /* --ion-primary TYPOGRAPHY */
+  --font-xs: 11px;
+  --font-sm: 13px;
+  --font-md: 15px;
+  --font-lg: 18px;
+  --font-xl: 22px;
+  --font-xxl: 28px;
+
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-bold: 600;
+
+  /* --ion-primary SPACING SYSTEM */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+
+  /* --ion-primary SHADOWS (ERP Professional) */
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.10);
+  --shadow-md: 0 2px 6px rgba(0,0,0,0.15);
+  --shadow-lg: 0 6px 18px rgba(0,0,0,0.20);
+
+  /* --ion-primary RADIUS */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+
+  /* --ion-primary EXTRA FOR DASHBOARD */
+  --card-hover-scale: 1.03;
+  --card-transition: 0.25s ease;
+  --icon-bg-opacity: 22; /* example 1565c0 22 => rgba effect */
+}
+
+
+/* =====================================================
+   --ion-primary DARK MODE – AUTO SWITCH (BEST CONTRAST)
+===================================================== */
+@media (prefers-color-scheme: dark) {
+  :root {
+
+    /* --ion-primary PRIMARY COLORS */
+    --ion-primary: #4d8dff;
+    --ion-primary-shade: #08306a;
+    --ion-primary-tint: #1e88e53b;
+
+    /* --ion-primary ACCENT */
+    --ion-secondary: #7c4dff;
+    --ion-tertiary: #26c6da;
+
+    /* --ion-primary BACKGROUND */
+    --ion-background: #121316;
+    --ion-background-alt: #181a1d;
+
+    /* --ion-primary SURFACE */
+    --ion-surface: #1c1f24;
+    --ion-surface-light: #24272c;
+    --ion-surface-dark: #111417;
+    --ion-item-background: #1d1f22;
+
+    /* --ion-primary TEXT */
+    --ion-text-dark: #eceff1;
+    --ion-text-medium: #cfd8dc;
+    --ion-text-light: #90a4ae;
+    --ion-text-white: #ffffff;
+
+    /* --ion-primary BORDER */
+    --ion-border: #2e3238;
+    --ion-border-soft: #383c42;
+    --ion-divider: #3c4148;
+
+    /* --ion-primary SHADOWS */
+    --shadow-sm: 0 0 4px rgba(255,255,255,0.06);
+    --shadow-md: 0 0 8px rgba(255,255,255,0.08);
+    --shadow-lg: 0 0 16px rgba(255,255,255,0.10);
+
+    /* --ion-primary DASHBOARD CUSTOM */
+    --card-hover-scale: 1.02;
+    --icon-bg-opacity: 28;
+  }
+}

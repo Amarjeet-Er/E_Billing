@@ -1,0 +1,40 @@
+ion-segment {
+  margin: 12px;
+}
+
+.terms-card {
+  margin: 12px;
+  border-radius: 12px;
+}
+
+.terms-content {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #374151;
+}
+
+.terms-content h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.terms-content h3 {
+  font-size: 15px;
+  margin-top: 16px;
+}
+
+.accept-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 16px;
+  font-size: 14px;
+}
+
+.accept-box ion-checkbox {
+  margin-top: 3px;
+}
+
+ion-button {
+  margin: 0 16px 16px;
+}

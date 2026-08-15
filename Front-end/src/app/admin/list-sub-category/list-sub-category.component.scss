@@ -1,0 +1,126 @@
+// .category-page {
+//   padding: 10px;
+//   background: var(--ion-background);
+// }
+
+// .topbar {
+//   background: var(--ion-primary);
+//   color: var(--ion-text-white) !important;
+//   padding: 7px 10px;
+//   border-radius: 6px;
+//   display: flex;
+//   justify-content: space-between;
+//   align-items: center;
+
+//   ion-title {
+//     margin: 0;
+//     font-size: 18px;
+//     font-weight: 600;
+//   }
+
+//   ion-buttons {
+//     ion-icon {
+//       font-size: 30px;
+//     }
+//   }
+// }
+
+// .top-row {
+//   display: flex;
+//   justify-content: space-between;
+//   align-items: center;
+//   margin: 10px 0;
+
+//   .total {
+//     font-size: 14px;
+//     color: var(--ion-text-dark);
+//   }
+
+//   .search-input {
+//     width: 260px;
+//     border-radius: 6px;
+//     background: var(--ion-surface-light);
+//     padding: 0 12px !important;
+//   }
+// }
+
+// .mat-elevation-z8 {
+//   height: calc(100vh - 178px);
+//   overflow: auto;
+// }
+
+// .ionic-table {
+//   width: 100%;
+//   border-collapse: collapse;
+//   white-space: nowrap;
+// }
+
+// :host ::ng-deep .mat-mdc-header-cell {
+//   background: var(--ion-primary) !important;
+//   color: var(--ion-text-white) !important;
+//   font-weight: 600;
+//   font-size: 14px;
+// }
+
+// :host ::ng-deep .mat-mdc-row:nth-child(even) {
+//   background: var(--ion-surface-light);
+// }
+
+// :host ::ng-deep .mat-mdc-row:hover {
+//   background: var(--ion-primary-tint) !important;
+//   cursor: pointer;
+// }
+
+// :host ::ng-deep .mat-mdc-cell {
+//   color: var(--ion-text-dark) !important;
+//   font-size: 14px;
+//   padding: 12px;
+// }
+
+// .action-cell {
+//   ion-icon {
+//     font-size: 22px;
+//     margin-right: 10px;
+//     cursor: pointer;
+//   }
+
+//   .delete {
+//     color: var(--ion-danger);
+//   }
+// }
+
+// .pagination {
+//   display: flex;
+//   justify-content: flex-end;
+//   gap: 12px;
+//   align-items: center;
+//   padding: 12px;
+
+//   ion-select {
+//     width: 60px;
+//     height: 32px;
+//   }
+
+//   ion-icon {
+//     font-size: 22px;
+//     cursor: pointer;
+//   }
+
+//   .disabled {
+//     opacity: 0.4;
+//     pointer-events: none;
+//   }
+// }
+
+// /* Responsive */
+// @media (max-width: 768px) {
+//   .pagination {
+//     justify-content: flex-start;
+//     flex-wrap: wrap;
+//     gap: 8px;
+
+//     span {
+//       font-size: 13px;
+//     }
+//   }
+// }

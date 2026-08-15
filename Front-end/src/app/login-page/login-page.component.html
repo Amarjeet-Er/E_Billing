@@ -1,0 +1,37 @@
+<ion-content class="auth-bg">
+  <div class="center-container">
+
+    <ion-card class="register-card">
+      <ion-card-header>
+        <ion-card-title>Login</ion-card-title>
+        <ion-card-subtitle>
+          E Billing System
+        </ion-card-subtitle>
+      </ion-card-header>
+
+      <ion-card-content>
+        <form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+
+          <ion-item>
+            <ion-input label="Email Id" placeholder="Enter Email" labelPlacement="floating" formControlName="email">
+            </ion-input>
+          </ion-item>
+
+          <ion-item>
+            <ion-input label="Password" placeholder="Enter Password" labelPlacement="floating" type="email"
+              formControlName="password">
+            </ion-input>
+          </ion-item>
+
+          <ion-button type="submit" expand="block" shape="round" class="register-btn" [disabled]="loginForm.invalid">
+            LOGIN
+          </ion-button>
+
+          <p class="login-text">Don’t have an account? <a (click)="onRegister()">Register Now</a> </p>
+
+        </form>
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+</ion-content>

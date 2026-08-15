@@ -1,0 +1,100 @@
+<div class="category-page">
+  <div class="topbar">
+    <ion-buttons (click)="onBack()">
+      <ion-button>
+        <ion-icon name="arrow-back"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Employee</ion-title>
+
+    <ion-buttons>
+      <ion-button (click)="onAdd()">
+        <ion-icon name="add-circle"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </div>
+
+  <div class="top-row">
+    <p class="total">Total: {{ filteredData.length }}</p>
+    <ion-input
+      class="search-input"
+      placeholder="Search..."
+      (ionInput)="applyFilter($event)"
+    ></ion-input>
+  </div>
+
+  <div class="mat-box mat-elevation-z8">
+    <table mat-table [dataSource]="paginatedData" matSort class="ionic-table">
+      <ng-container matColumnDef="sn">
+        <th mat-header-cell *matHeaderCellDef>S.N.</th>
+        <td mat-cell *matCellDef="let row; let i = index">
+          {{ offset + i + 1 }}
+        </td>
+      </ng-container>
+
+      <ng-container matColumnDef="name">
+        <th mat-header-cell mat-sort-header *matHeaderCellDef>Category</th>
+        <td mat-cell *matCellDef="let row">{{ row.name }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="status">
+        <th mat-header-cell mat-sort-header *matHeaderCellDef>Status</th>
+        <td mat-cell *matCellDef="let row">{{ row.status }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="description">
+        <th mat-header-cell mat-sort-header *matHeaderCellDef>Description</th>
+        <td mat-cell *matCellDef="let row">{{ row.description }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="action">
+        <th mat-header-cell *matHeaderCellDef>Action</th>
+        <td mat-cell *matCellDef="let row" class="action-cell">
+          <ion-icon name="create-outline" (click)="onEdit(row)"></ion-icon>
+          <ion-icon
+            name="trash-outline"
+            class="delete"
+            (click)="onDelete(row)"
+          ></ion-icon>
+        </td>
+      </ng-container>
+
+      <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+      <tr mat-row *matRowDef="let row; columns: displayedColumns"></tr>
+
+      <tr class="mat-row" *matNoDataRow>
+        <td class="mat-cell" colspan="5">No matching data</td>
+      </tr>
+    </table>
+
+    <div class="pagination">
+      <span>Items per page:</span>
+
+      <ion-select
+        [(ngModel)]="pageSize"
+        (ionChange)="refreshPagination()"
+        interface="popover"
+      >
+        <ion-select-option *ngFor="let p of [10, 25, 50]" [value]="p">{{
+          p
+        }}</ion-select-option>
+      </ion-select>
+
+      <span
+        >{{ offset + 1 }} - {{ offset + paginatedData.length }} of
+        {{ filteredData.length }}</span
+      >
+
+      <ion-icon
+        name="chevron-back-outline"
+        (click)="prevPage()"
+        [class.disabled]="page === 1"
+      ></ion-icon>
+      <ion-icon
+        name="chevron-forward-outline"
+        (click)="nextPage()"
+        [class.disabled]="offset + pageSize >= filteredData.length"
+      ></ion-icon>
+    </div>
+  </div>
+</div>

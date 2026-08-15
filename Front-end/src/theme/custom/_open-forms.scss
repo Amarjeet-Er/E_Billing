@@ -1,0 +1,55 @@
+/* ===== Dialog Card ===== */
+.dialog {
+  background: var(--ion-background);
+  width: 520px;
+  max-width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  padding: 0;
+}
+
+ion-toolbar {
+  --background: var(--ion-primary) !important;
+  color: var(--ion-text-white);
+  ion-icon {
+    color: var(--ion-text-white);
+    font-size: 30px;
+  }
+}
+
+/* Popup Animation */
+@keyframes popup {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===== Form Layout ===== */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  ion-list {
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+  }
+}
+
+/* ===== Save Button ===== */
+.save-btn {
+  margin: 8px;
+  height: 48px;
+  font-size: 16px;
+  letter-spacing: 0.3px;
+  --border-radius: 12px;
+  color: var(--ion-text-white);
+
+  ion-icon {
+    margin-right: 6px;
+  }
+}

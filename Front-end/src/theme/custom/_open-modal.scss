@@ -1,0 +1,20 @@
+.open-modal {
+  --width: auto;
+  --height: auto;
+  --min-width: unset;
+  --min-height: unset;
+  background: transparent !important;
+}
+
+.open-modal::part(content) {
+  margin: 10px;
+  width: auto !important;
+  height: auto !important;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+  animation: popup 0.3s ease;
+}
+.open-modal::part(backdrop) {
+  background: rgba(0, 0, 0, 0.45);
+}

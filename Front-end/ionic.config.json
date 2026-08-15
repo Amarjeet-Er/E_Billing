@@ -1,0 +1,7 @@
+{
+  "name": "E-Billing-Software",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

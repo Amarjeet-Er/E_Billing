@@ -1,0 +1,144 @@
+<ion-menu contentId="main-content" class="app-menu">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title>E Billing Software</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <ion-content>
+    <ion-list class="menu-list" lines="full">
+
+      <!-- DASHBOARD -->
+      <ion-item button class="menu-item" (click)="goto('/admin/dashboard')">
+        <ion-icon name="speedometer-outline" slot="start"></ion-icon>
+        <span>Dashboard</span>
+      </ion-item>
+
+      <!-- MASTER -->
+      <div class="menu-group">
+        <ion-item button class="menu-item" (click)="toggle('category')">
+          <ion-icon name="grid-outline" slot="start"></ion-icon>
+          <span>Master</span>
+          <ion-icon [name]="isOpen.category ? 'chevron-up-outline' : 'chevron-down-outline'" slot="end"></ion-icon>
+        </ion-item>
+
+        <div class="submenu" [class.open]="isOpen.category">
+          <ion-item button class="menu-item sub" (click)="goto('/admin/category')">
+            <ion-icon name="folder-outline" slot="start"></ion-icon>
+            <span>Category</span>
+          </ion-item>
+
+          <ion-item button class="menu-item sub" (click)="goto('/admin/sub-category')">
+            <ion-icon name="albums-outline" slot="start"></ion-icon>
+            <span>Sub Category</span>
+          </ion-item>
+
+          <ion-item button class="menu-item sub" (click)="goto('/admin/product')">
+            <ion-icon name="pricetag-outline" slot="start"></ion-icon>
+            <span>Product</span>
+          </ion-item>
+        </div>
+      </div>
+
+      <!-- INVENTORY -->
+      <div class="menu-group">
+        <ion-item button class="menu-item" (click)="toggle('inventory')">
+          <ion-icon name="cube-outline" slot="start"></ion-icon>
+          <span>Inventory</span>
+          <ion-icon [name]="isOpen.inventory ? 'chevron-up-outline' : 'chevron-down-outline'" slot="end"></ion-icon>
+        </ion-item>
+
+        <div class="submenu" [class.open]="isOpen.inventory">
+          <ion-item button class="menu-item sub" (click)="goto('/admin/stock')">
+            <ion-icon name="layers-outline" slot="start"></ion-icon>
+            <span>Stock</span>
+          </ion-item>
+
+          <ion-item button class="menu-item sub" (click)="goto('/admin/supplier')">
+            <ion-icon name="people-outline" slot="start"></ion-icon>
+            <span>Supplier</span>
+          </ion-item>
+
+          <ion-item button class="menu-item sub" (click)="goto('/admin/purchase')">
+            <ion-icon name="cart-outline" slot="start"></ion-icon>
+            <span>Purchase</span>
+          </ion-item>
+        </div>
+      </div>
+
+      <!-- REPORTS -->
+      <div class="menu-group">
+        <ion-item button class="menu-item" (click)="toggle('reports')">
+          <ion-icon name="stats-chart-outline" slot="start"></ion-icon>
+          <span>Reports</span>
+          <ion-icon [name]="isOpen.reports ? 'chevron-up-outline' : 'chevron-down-outline'" slot="end"></ion-icon>
+        </ion-item>
+
+        <div class="submenu" [class.open]="isOpen.reports">
+          <ion-item button class="menu-item sub" (click)="goto('/admin/sales-report')">
+            <ion-icon name="receipt-outline" slot="start"></ion-icon>
+            <span>Sales Report</span>
+          </ion-item>
+
+          <ion-item button class="menu-item sub" (click)="goto('/admin/profit-loss-report')">
+            <ion-icon name="trending-up-outline" slot="start"></ion-icon>
+            <span>Profit & Loss</span>
+          </ion-item>
+        </div>
+      </div>
+
+      <!-- OTHERS -->
+      <ion-item button class="menu-item" (click)="goto('/admin/customer')">
+        <ion-icon name="person-circle-outline" slot="start"></ion-icon>
+        <span>Customer</span>
+      </ion-item>
+
+      <ion-item button class="menu-item" (click)="goto('/admin/employee')">
+        <ion-icon name="id-card-outline" slot="start"></ion-icon>
+        <span>Employee</span>
+      </ion-item>
+
+      <ion-item button class="menu-item" (click)="goto('/admin/expense')">
+        <ion-icon name="wallet-outline" slot="start"></ion-icon>
+        <span>Expense</span>
+      </ion-item>
+
+      <ion-item button class="menu-item" (click)="goto('/')">
+        <ion-icon name="wallet-outline" slot="start"></ion-icon>
+        <span>Logout</span>
+      </ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+
+<!-- MAIN CONTENT -->
+<div class="ion-page" id="main-content">
+  <ion-header>
+    <ion-toolbar color="primary">
+
+      <!-- Menu button on left -->
+      <ion-buttons slot="start">
+        <ion-menu-button></ion-menu-button>
+      </ion-buttons>
+
+      <!-- Title in center -->
+      <ion-title>E Billing Software</ion-title>
+
+      <!-- Avatars / icons on right -->
+      <ion-buttons slot="end" class="avatar-buttons">
+        <ion-avatar class="avatar-icon">
+          <ion-icon name="chatbox"></ion-icon>
+        </ion-avatar>
+        <ion-avatar class="avatar-icon">
+          <ion-icon name="person-circle"></ion-icon>
+        </ion-avatar>
+      </ion-buttons>
+
+    </ion-toolbar>
+  </ion-header>
+
+
+  <ion-content>
+    <ion-router-outlet></ion-router-outlet>
+  </ion-content>
+</div>

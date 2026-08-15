@@ -1,0 +1,30 @@
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.image-box {
+  margin-top: 15px;
+}
+
+.upload-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.preview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin-top: 10px;
+  border-radius: 8px;
+  display: block;
+}

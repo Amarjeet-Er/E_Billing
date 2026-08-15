@@ -1,0 +1,40 @@
+<ion-content class="dashboard ion-padding">
+
+  <!-- HEADER -->
+  <div class="header">
+    <!-- <h1>Dashboard</h1> -->
+  </div>
+
+  <!-- MAIN GRID -->
+  <div class="grid main-grid">
+    <div 
+      class="card main-card" 
+      *ngFor="let item of items"
+      (click)="onRoute(item.url)"
+    >
+      <div class="icon" [style.background]="item.bg">
+        <ion-icon [name]="item.icon"></ion-icon>
+      </div>
+
+      <div class="content">
+        <h3>{{ item.name }}</h3>
+        <span>{{ item.count }}</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUICK ACTIONS -->
+  <h2 class="section-title">Quick Actions</h2>
+
+  <div class="grid action-grid">
+    <div 
+      class="card action-card" 
+      *ngFor="let ac of actions"
+      (click)="onRoute(ac.url)"
+    >
+      <ion-icon [name]="ac.icon"></ion-icon>
+      <p>{{ ac.name }}</p>
+    </div>
+  </div>
+
+</ion-content>

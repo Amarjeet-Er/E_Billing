@@ -1,0 +1,86 @@
+/* BASE MENU */
+.app-menu {
+  --background: var(--ion-background);
+}
+ion-title{
+  color: var(--ion-text-white);
+}
+.menu-list{
+  padding: 0;
+}
+/* UNIVERSAL MENU ITEM */
+.menu-item {
+  --background: var(--ion-surface);
+  display: flex;
+  align-items: center;
+  transition: 0.2s ease-in-out;
+
+  ion-icon {
+    font-size: 22px;
+    margin-right: 10px;
+    color: var(--ion-primary);
+    transition: 0.25s ease-in-out;
+  }
+
+  span {
+    font-weight: 500;
+    transition: 0.25s ease-in-out;
+  }
+
+  &:hover ion-icon {
+    transform: translateX(6px);
+  }
+
+  &:hover span {
+    transform: translateX(6px);
+  }
+
+  &:hover {
+    background: var(--ion-surface-light);
+  }
+}
+
+/* SUBMENU */
+.submenu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, padding 0.25s;
+
+  &.open {
+    max-height: 400px;
+  }
+
+  .menu-item.sub {   
+    ion-icon{
+      margin-left: 16px;
+    }
+  }
+}
+
+/* GROUP TITLE STYLE */
+.menu-group .menu-item {
+  font-weight: 600;
+}
+
+
+
+.avatar-buttons {
+  display: flex;
+  gap: 10px; /* space between avatars */
+}
+
+.avatar-icon {
+  border: 2px solid #fff; /* white border */
+  border-radius: 50%;
+  padding: 4px; /* optional: space inside the border */
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-icon ion-icon {
+  font-size: 24px;
+  color: #fff;
+}

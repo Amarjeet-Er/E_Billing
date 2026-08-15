@@ -1,0 +1,64 @@
+<div class="dialog">
+  <ion-header>
+    <ion-toolbar>
+      <ion-buttons slot="end">
+        <ion-button (click)="onClose()">
+          <ion-icon name="close-circle"></ion-icon>
+        </ion-button>
+      </ion-buttons>
+      <ion-title slot="start">Add Category</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <form #catForm="ngForm" (ngSubmit)="submit(catForm)" class="form">
+    <ion-list lines="none">
+      <!-- CATEGORY NAME -->
+
+      <ion-item>
+        <ion-input
+          label="Category Name *"
+          labelPlacement="floating"
+          [(ngModel)]="model.name"
+          name="name"
+          required
+          errorText="Category name is required"
+        ></ion-input>
+      </ion-item>
+
+      <!-- Status -->
+      <ion-item class="input-field">
+        <ion-select
+          label="Status *"
+          labelPlacement="floating"
+          [(ngModel)]="model.status"
+          name="status"
+          required
+          interface="popover"
+          errorText="Required field"
+        >
+          <ion-select-option value="Active">Active</ion-select-option>
+          <ion-select-option value="Inactive">Inactive</ion-select-option>
+        </ion-select>
+      </ion-item>
+
+      <!-- Description -->
+      <ion-item class="input-field">
+        <ion-textarea
+          label="Description *"
+          labelPlacement="floating"
+          [(ngModel)]="model.description"
+          name="description"
+          required
+          autoGrow="true"
+          errorText="Required field"
+        ></ion-textarea>
+      </ion-item>
+
+      <!-- Button -->
+      <ion-button expand="block" class="save-btn" type="submit">
+        <ion-icon name="save-outline"></ion-icon>
+        Save Category
+      </ion-button>
+    </ion-list>
+  </form>
+</div>

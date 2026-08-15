@@ -1,0 +1,123 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Terms & Conditions & Privacy Policy</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <!-- Language Tabs -->
+  <ion-segment [(ngModel)]="language" value="en">
+    <ion-segment-button value="en">
+      <ion-label>English</ion-label>
+    </ion-segment-button>
+
+    <ion-segment-button value="hi">
+      <ion-label>हिंदी</ion-label>
+    </ion-segment-button>
+  </ion-segment>
+
+  <!-- Content Card -->
+  <ion-card class="terms-card">
+    <ion-card-content>
+
+      <!-- English Content -->
+      <div *ngIf="language === 'en'" class="terms-content">
+        <h2>Terms & Conditions – E-Billing Software (India Only)</h2>
+
+        <ol>
+          <li><strong>Introduction:</strong> This software is designed for retail businesses and hardware shops in India. Using it confirms acceptance of these terms.</li>
+          <li><strong>Eligibility:</strong> Users must be 18+ years old and legally able to enter into agreements under Indian law.</li>
+          <li><strong>Geographic Scope:</strong> The software is intended for India only. Use outside India is unsupported.</li>
+          <li><strong>User Roles:</strong>
+            <ul>
+              <li><strong>Admin/Owner:</strong> Full control over products, stock, purchases, pricing, GST, employees, reports, backups, and system settings.</li>
+              <li><strong>Billing Staff:</strong> Can create bills, process payments, view stock, and handle returns. Cannot modify system settings or pricing.</li>
+            </ul>
+          </li>
+          <li><strong>Modules Included:</strong> Product & Stock Management, Sales & GST Reports, Profit & Loss, Customer & Employee Management, Expenses, Backup & Restore, Day-End Reports, and Shop Settings.</li>
+          <li><strong>Data Accuracy:</strong> Users are responsible for correct entry of all data. Software owner is not liable for wrong decisions based on user data.</li>
+          <li><strong>Data Modification & Backup:</strong> Deletion or editing may be irreversible. Regular backups are recommended. Data loss is at the user’s risk.</li>
+          <li><strong>Financial, Legal, & Tax Disclaimer:</strong> The software is only a management tool. It does not provide accounting, legal, or tax advice. Users are responsible for GST filing and compliance.</li>
+          <li><strong>System Availability:</strong> Continuous uptime is not guaranteed. The owner is not responsible for downtime, connectivity issues, hardware failures, or power outages.</li>
+          <li><strong>Account Security:</strong> Users must secure credentials. Admin manages employee access. Misuse due to shared or compromised passwords is the user’s responsibility.</li>
+          <li><strong>Email & Notifications:</strong> System-generated emails may be sent. Delivery is not guaranteed and does not affect system functionality.</li>
+          <li><strong>Prohibited Activities:</strong> No illegal use, fraud, data manipulation, hacking attempts, or use outside India.</li>
+          <li><strong>Limitation of Liability:</strong> The owner is not liable for business loss, profit loss, data loss, or operational disruption. Use is at user’s own risk.</li>
+          <li><strong>Termination:</strong> Access may be suspended if terms are violated. Users may discontinue use anytime.</li>
+          <li><strong>Updates:</strong> Terms and software features may change. Continued use implies acceptance of updates.</li>
+          <li><strong>Governing Law:</strong> Indian law governs these terms. Disputes are subject to Indian courts.</li>
+        </ol>
+
+        <h2>Privacy Policy</h2>
+        <ol>
+          <li><strong>Data Collection:</strong> We collect user information such as name, contact, and business details for system functionality and reporting.</li>
+          <li><strong>Use of Data:</strong> Data is used for billing, reporting, analytics, GST calculation, and system management only.</li>
+          <li><strong>Data Security:</strong> We implement reasonable measures to protect your data. Users should also maintain strong passwords and backups.</li>
+          <li><strong>Data Sharing:</strong> No personal or business data is shared with third parties without consent, except for legal requirements.</li>
+          <li><strong>Retention:</strong> Data is retained until the user account exists. Users may delete data but are responsible for backups.</li>
+          <li><strong>User Rights:</strong> Users can request data access or deletion by contacting support.</li>
+          <li><strong>Cookies & Tracking:</strong> Minimal usage for app functionality only. No marketing or tracking without consent.</li>
+          <li><strong>Changes:</strong> Privacy Policy may be updated. Continued use means acceptance of changes.</li>
+        </ol>
+      </div>
+
+      <!-- Hindi Content -->
+      <div *ngIf="language === 'hi'" class="terms-content">
+        <h2>नियम और शर्तें – ई-बिलिंग सॉफ्टवेयर (केवल भारत)</h2>
+
+        <ol>
+          <li><strong>परिचय:</strong> यह सॉफ्टवेयर भारत में रिटेल व्यवसाय और हार्डवेयर दुकानों के लिए है। इसका उपयोग करके आप इन नियमों को स्वीकार करते हैं।</li>
+          <li><strong>पात्रता:</strong> उपयोगकर्ता 18+ वर्ष के होने चाहिए और भारतीय कानून के तहत कानूनी रूप से सक्षम होना चाहिए।</li>
+          <li><strong>भौगोलिक दायरा:</strong> सॉफ्टवेयर केवल भारत के लिए है। भारत के बाहर उपयोग असमर्थित है।</li>
+          <li><strong>उपयोगकर्ता भूमिकाएँ:</strong>
+            <ul>
+              <li><strong>एडमिन / मालिक:</strong> उत्पाद, स्टॉक, खरीद, मूल्य, GST, कर्मचारी, रिपोर्ट, बैकअप और सिस्टम सेटिंग पर पूरा नियंत्रण।</li>
+              <li><strong>बिलिंग स्टाफ:</strong> बिल बनाना, भुगतान लेना, स्टॉक देखना और रिटर्न करना। सिस्टम सेटिंग या मूल्य परिवर्तित नहीं कर सकते।</li>
+            </ul>
+          </li>
+          <li><strong>मॉड्यूल्स:</strong> उत्पाद एवं स्टॉक प्रबंधन, बिक्री और GST रिपोर्ट, लाभ और हानि, ग्राहक एवं कर्मचारी प्रबंधन, खर्च, बैकअप और पुनर्स्थापना, दिन के अंत की रिपोर्ट, और दुकान सेटिंग्स।</li>
+          <li><strong>डेटा की सटीकता:</strong> सभी डेटा की सही प्रविष्टि उपयोगकर्ता की जिम्मेदारी है। गलत निर्णयों के लिए सॉफ़्टवेयर मालिक जिम्मेदार नहीं है।</li>
+          <li><strong>डेटा संपादन और बैकअप:</strong> डेटा हटाना या संपादित करना स्थायी हो सकता है। नियमित बैकअप रखें। डेटा हानि उपयोगकर्ता के जोखिम पर है।</li>
+          <li><strong>वित्तीय, कानूनी और कर अस्वीकरण:</strong> सॉफ़्टवेयर केवल प्रबंधन उपकरण है। यह कानूनी, लेखांकन या कर परामर्श नहीं देता। GST और रिपोर्ट केवल संकेतात्मक हैं। अनुपालन उपयोगकर्ता की जिम्मेदारी है।</li>
+          <li><strong>सिस्टम उपलब्धता:</strong> लगातार उपलब्धता की गारंटी नहीं। इंटरनेट, सर्वर, डिवाइस या बिजली की समस्याओं के लिए मालिक जिम्मेदार नहीं है।</li>
+          <li><strong>खाता सुरक्षा:</strong> उपयोगकर्ता अपने लॉगिन विवरण सुरक्षित रखें। एडमिन कर्मचारी पहुंच नियंत्रित करे। पासवर्ड साझा या लीक होने पर जिम्मेदारी उपयोगकर्ता की है।</li>
+          <li><strong>ईमेल और नोटिफिकेशन:</strong> सिस्टम ईमेल भेज सकता है। डिलीवरी की गारंटी नहीं है।</li>
+          <li><strong>निषिद्ध गतिविधियाँ:</strong> कोई अवैध उपयोग, धोखाधड़ी, डेटा हेरफेर, हैकिंग प्रयास या भारत के बाहर उपयोग नहीं।</li>
+          <li><strong>दायित्व की सीमा:</strong> मालिक व्यापारिक हानि, डेटा हानि या संचालन में बाधा के लिए जिम्मेदार नहीं है। उपयोग आपके जोखिम पर है।</li>
+          <li><strong>समाप्ति:</strong> नियमों का उल्लंघन होने पर पहुँच निलंबित की जा सकती है। उपयोगकर्ता कभी भी उपयोग बंद कर सकते हैं।</li>
+          <li><strong>अपडेट्स:</strong> नियम और सॉफ़्टवेयर फीचर्स अपडेट हो सकते हैं। लगातार उपयोग का अर्थ है कि आप अपडेट्स स्वीकार करते हैं।</li>
+          <li><strong>लागू कानून:</strong> भारतीय कानून लागू होंगे। विवाद केवल भारतीय न्यायालयों के अधीन होंगे।</li>
+        </ol>
+
+        <h2>गोपनीयता नीति</h2>
+        <ol>
+          <li><strong>डेटा संग्रह:</strong> उपयोगकर्ता का नाम, संपर्क और व्यवसाय विवरण केवल सिस्टम कार्य और रिपोर्टिंग के लिए।</li>
+          <li><strong>डेटा उपयोग:</strong> बिलिंग, रिपोर्ट, एनालिटिक्स, GST गणना और सिस्टम प्रबंधन के लिए।</li>
+          <li><strong>डेटा सुरक्षा:</strong> डेटा सुरक्षा के लिए उचित उपाय। उपयोगकर्ता मजबूत पासवर्ड और बैकअप रखें।</li>
+          <li><strong>डेटा साझा करना:</strong> उपयोगकर्ता की अनुमति के बिना कोई डेटा तृतीय पक्ष के साथ साझा नहीं। कानूनी आवश्यकता छोड़कर।</li>
+          <li><strong>डेटा संग्रहण:</strong> जब तक उपयोगकर्ता खाता है, डेटा रखा जाएगा। उपयोगकर्ता बैकअप के लिए जिम्मेदार।</li>
+          <li><strong>उपयोगकर्ता अधिकार:</strong> डेटा एक्सेस या हटाने का अनुरोध कर सकते हैं।</li>
+          <li><strong>कुकीज़ और ट्रैकिंग:</strong> केवल ऐप कार्यक्षमता के लिए। बिना अनुमति कोई मार्केटिंग या ट्रैकिंग नहीं।</li>
+          <li><strong>परिवर्तन:</strong> गोपनीयता नीति समय-समय पर अपडेट हो सकती है। लगातार उपयोग का अर्थ है स्वीकार करना।</li>
+        </ol>
+      </div>
+
+    </ion-card-content>
+  </ion-card>
+
+  <!-- Accept Section -->
+  <div class="accept-box">
+    <ion-checkbox [(ngModel)]="accepted"></ion-checkbox>
+    <span>
+      I agree to the Terms & Conditions & Privacy Policy
+      <br />
+      मैं नियम और शर्तों एवं गोपनीयता नीति से सहमत हूँ
+    </span>
+  </div>
+
+  <ion-button expand="block" color="primary" [disabled]="!accepted" (click)="acceptTerms()">
+    Continue
+  </ion-button>
+
+</ion-content>

@@ -1,0 +1,123 @@
+<div class="dialog">
+  <ion-header>
+    <ion-toolbar>
+      <ion-title>Add Product</ion-title>
+
+      <ion-buttons slot="end">
+        <ion-button (click)="onClose()">
+          <ion-icon name="close-circle"></ion-icon>
+        </ion-button>
+      </ion-buttons>
+    </ion-toolbar>
+  </ion-header>
+
+  <form #productForm="ngForm" (ngSubmit)="submit(productForm)" class="form">
+
+    <!-- GRID FORM -->
+    <div class="form-grid">
+
+      <!-- Category -->
+      <ion-item>
+        <ion-select label="Category *" labelPlacement="floating"
+                    [(ngModel)]="model.category" name="category" required>
+          <ion-select-option *ngFor="let c of categoryNames" [value]="c">
+            {{ c }}
+          </ion-select-option>
+        </ion-select>
+      </ion-item>
+
+      <!-- Sub Category -->
+      <ion-item>
+        <ion-select label="Sub Category *" labelPlacement="floating"
+                    [(ngModel)]="model.subCategory" name="subCategory" required>
+          <ion-select-option *ngFor="let s of subCategoryNames" [value]="s">
+            {{ s }}
+          </ion-select-option>
+        </ion-select>
+      </ion-item>
+
+      <!-- Product Name -->
+      <ion-item>
+        <ion-input label="Product Name *" labelPlacement="floating"
+                   [(ngModel)]="model.productName" name="productName" required>
+        </ion-input>
+      </ion-item>
+
+      <!-- Brand -->
+      <ion-item>
+        <ion-input label="Brand Name" labelPlacement="floating"
+                   [(ngModel)]="model.brand" name="brand">
+        </ion-input>
+      </ion-item>
+
+      <!-- Unit -->
+      <ion-item>
+        <ion-select label="Unit *" labelPlacement="floating"
+                    [(ngModel)]="model.unit" name="unit" required>
+          <ion-select-option value="pcs">Pcs</ion-select-option>
+          <ion-select-option value="box">Box</ion-select-option>
+          <ion-select-option value="kg">KG</ion-select-option>
+          <ion-select-option value="liter">Liter</ion-select-option>
+        </ion-select>
+      </ion-item>
+
+      <!-- Purchase Price -->
+      <ion-item>
+        <ion-input type="number" label="Purchase Price *" labelPlacement="floating"
+                   [(ngModel)]="model.purchasePrice" name="purchasePrice" required>
+        </ion-input>
+      </ion-item>
+
+      <!-- Selling Price -->
+      <ion-item>
+        <ion-input type="number" label="Selling Price *" labelPlacement="floating"
+                   [(ngModel)]="model.sellingPrice" name="sellingPrice" required>
+        </ion-input>
+      </ion-item>
+
+      <!-- GST -->
+      <ion-item>
+        <ion-input type="number" label="GST %" labelPlacement="floating"
+                   [(ngModel)]="model.gst" name="gst">
+        </ion-input>
+      </ion-item>
+
+      <!-- HSN -->
+      <ion-item>
+        <ion-input label="HSN Code" labelPlacement="floating"
+                   [(ngModel)]="model.hsn" name="hsn">
+        </ion-input>
+      </ion-item>
+
+      <!-- Opening Stock -->
+      <ion-item>
+        <ion-input type="number" label="Opening Stock *" labelPlacement="floating"
+                   [(ngModel)]="model.openingStock" name="openingStock" required>
+        </ion-input>
+      </ion-item>
+
+      <!-- Minimum Stock Alert -->
+      <ion-item>
+        <ion-input type="number" label="Minimum Stock Alert" labelPlacement="floating"
+                   [(ngModel)]="model.minStockAlert" name="minStockAlert">
+        </ion-input>
+      </ion-item>
+
+    </div>
+
+    <!-- IMAGE UPLOAD -->
+    <div class="image-box">
+      <label class="upload-label">Product Image (Optional)</label>
+      <input type="file" accept="image/*" (change)="onImagePicked($event)" />
+
+      <img *ngIf="previewImage" [src]="previewImage" class="preview" />
+    </div>
+
+    <!-- SAVE BUTTON -->
+    <ion-button expand="block" class="save-btn" type="submit">
+      <ion-icon name="save-outline"></ion-icon>
+      Save Product
+    </ion-button>
+
+  </form>
+</div>
